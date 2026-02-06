@@ -1,0 +1,41 @@
+/* body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: #f4f4f4;
+}
+
+.container {
+  margin-top: 50px;
+}
+
+.traffic-box {
+  width: 120px;
+  padding: 20px;
+  margin: 20px auto;
+  background: black;
+  border-radius: 20px;
+}
+
+.light {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  margin: 15px auto;
+  opacity: 0.3;
+  transition: 0.3s;
+}
+
+.red { background: red; }
+.yellow { background: yellow; }
+.green { background: green; }
+
+.on {
+  opacity: 1;
+  box-shadow: 0 0 20px white;
+}
+
+button {
+  margin: 5px;
+  padding: 8px 15px;
+  cursor: pointer;
+} */
